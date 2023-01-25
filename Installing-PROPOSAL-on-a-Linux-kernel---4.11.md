@@ -1,6 +1,6 @@
 # Installing PROPOSAL on a Linux kernel < 4.11
 
-As described in issue #186, there are problems when installing PROPOSAL via pip and/or conan on Linux kernels older than 4.11.
+As described in issue [#186](https://github.com/tudo-astroparticlephysics/PROPOSAL/issues/186) , there are problems when installing PROPOSAL via pip and/or conan on Linux kernels older than 4.11.
 This guide provides a possible step-by-step solution to install PROPOSAL on these systems.
 
 ### Preparations
