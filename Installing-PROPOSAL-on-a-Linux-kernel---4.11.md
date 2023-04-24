@@ -12,7 +12,7 @@ This guide provides a possible step-by-step solution to install PROPOSAL on thes
 - Make sure that conan is installed (check with `conan`). If not, do
 
 ```
-    pip install conan
+    pip install -Iv conan==1.59.0
 ```
 
 - Reset conan default profile. This is necessary especially if a different compiler has been loaded. This can be done with
